@@ -1,9 +1,10 @@
-
 import { useEffect, useState } from "react";
 import { fetchContentful } from "../services/contentful";
 import { HOME_PAGE_QUERY } from "../graphql/homePageQuery";
 import HeroSlider from "./HeroSlider";
 import ContentSection from "./ContentSection";
+import BenefitsPlan from "./BenefitsPlan";
+
 import { useContentfulLiveUpdates } from "@contentful/live-preview/react";
 
 function HomePage() {
@@ -48,17 +49,15 @@ function HomePage() {
               );
 
             case "ContentSection":
-              return (
-                <ContentSection
-                  key={section.sys.id}
-                  section={section}
-                />
-              );
+              return <ContentSection key={section.sys.id} section={section} />;
+
+            case "BenefitsPlan":
+              return <BenefitsPlan key={index} data={section} />;
 
             default:
               return null;
           }
-        }
+        },
       )}
     </div>
   );

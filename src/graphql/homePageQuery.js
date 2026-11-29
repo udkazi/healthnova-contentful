@@ -31,6 +31,16 @@ export const HOME_PAGE_QUERY = `
                 }
               }
             }
+            ...on BenefitsPlan{
+              internalName
+              mainTitle
+              image{
+                url
+              }
+              pointLists{
+                json
+              }
+            }
 
             ... on ContentSection {
               sys {

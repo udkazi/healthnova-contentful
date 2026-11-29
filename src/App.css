@@ -1,1 +1,31 @@
-  
+  .benefits-plan {
+  padding: 50px 8%;
+}
+
+.benefits-plan h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.benefits-plan img {
+  max-width: 100%;
+  height: auto;
+}
+
+.benefits-content h1 {
+  font-size: 26px;
+  margin-bottom: 16px;
+}
+
+.benefits-content ul {
+  padding-left: 25px;
+  list-style: disc;
+}
+
+.benefits-content li {
+  margin-bottom: 10px;
+}
+
+.benefits-content p {
+  line-height: 1.7;
+}
